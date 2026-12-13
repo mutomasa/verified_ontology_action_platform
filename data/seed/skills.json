@@ -1,0 +1,82 @@
+[
+  {
+    "id": "APPROVAL",
+    "name": "Approval",
+    "parentSkillId": null
+  },
+  {
+    "id": "CONTRACT_REVIEW",
+    "name": "Contract Review",
+    "parentSkillId": null
+  },
+  {
+    "id": "COST_ANALYSIS",
+    "name": "Cost Analysis",
+    "parentSkillId": "QUOTE_EVALUATION"
+  },
+  {
+    "id": "DELIVERY_MANAGEMENT",
+    "name": "Delivery Management",
+    "parentSkillId": null
+  },
+  {
+    "id": "E_RFQ",
+    "name": "E Rfq",
+    "parentSkillId": "RFQ"
+  },
+  {
+    "id": "GLOBAL_SOURCING",
+    "name": "Global Sourcing",
+    "parentSkillId": "SOURCING"
+  },
+  {
+    "id": "INSPECTION",
+    "name": "Inspection",
+    "parentSkillId": null
+  },
+  {
+    "id": "LEGAL_COMPLIANCE",
+    "name": "Legal Compliance",
+    "parentSkillId": "CONTRACT_REVIEW"
+  },
+  {
+    "id": "LOGISTICS",
+    "name": "Logistics",
+    "parentSkillId": "DELIVERY_MANAGEMENT"
+  },
+  {
+    "id": "NEGOTIATION",
+    "name": "Negotiation",
+    "parentSkillId": null
+  },
+  {
+    "id": "QUALITY_INSPECTION",
+    "name": "Quality Inspection",
+    "parentSkillId": "INSPECTION"
+  },
+  {
+    "id": "QUOTE_EVALUATION",
+    "name": "Quote Evaluation",
+    "parentSkillId": null
+  },
+  {
+    "id": "REQUIREMENT_ANALYSIS",
+    "name": "Requirement Analysis",
+    "parentSkillId": null
+  },
+  {
+    "id": "RFQ",
+    "name": "Rfq",
+    "parentSkillId": null
+  },
+  {
+    "id": "SOURCING",
+    "name": "Sourcing",
+    "parentSkillId": null
+  },
+  {
+    "id": "STRATEGIC_NEGOTIATION",
+    "name": "Strategic Negotiation",
+    "parentSkillId": "NEGOTIATION"
+  }
+]

@@ -1,0 +1,337 @@
+{
+  "departments": [
+    {
+      "id": "D001",
+      "name": "調達部"
+    },
+    {
+      "id": "D002",
+      "name": "法務部"
+    },
+    {
+      "id": "D003",
+      "name": "品質保証部"
+    },
+    {
+      "id": "D004",
+      "name": "事業部"
+    }
+  ],
+  "roles": [
+    {
+      "id": "APPROVER",
+      "name": "Approver"
+    },
+    {
+      "id": "BUYER",
+      "name": "Buyer"
+    },
+    {
+      "id": "INSPECTOR",
+      "name": "Inspector"
+    },
+    {
+      "id": "LEGAL",
+      "name": "Legal"
+    },
+    {
+      "id": "MANAGER",
+      "name": "Manager"
+    }
+  ],
+  "skills": [
+    {
+      "id": "APPROVAL",
+      "name": "Approval",
+      "parentSkillId": null
+    },
+    {
+      "id": "CONTRACT_REVIEW",
+      "name": "Contract Review",
+      "parentSkillId": null
+    },
+    {
+      "id": "COST_ANALYSIS",
+      "name": "Cost Analysis",
+      "parentSkillId": "QUOTE_EVALUATION"
+    },
+    {
+      "id": "DELIVERY_MANAGEMENT",
+      "name": "Delivery Management",
+      "parentSkillId": null
+    },
+    {
+      "id": "E_RFQ",
+      "name": "E Rfq",
+      "parentSkillId": "RFQ"
+    },
+    {
+      "id": "GLOBAL_SOURCING",
+      "name": "Global Sourcing",
+      "parentSkillId": "SOURCING"
+    },
+    {
+      "id": "INSPECTION",
+      "name": "Inspection",
+      "parentSkillId": null
+    },
+    {
+      "id": "LEGAL_COMPLIANCE",
+      "name": "Legal Compliance",
+      "parentSkillId": "CONTRACT_REVIEW"
+    },
+    {
+      "id": "LOGISTICS",
+      "name": "Logistics",
+      "parentSkillId": "DELIVERY_MANAGEMENT"
+    },
+    {
+      "id": "NEGOTIATION",
+      "name": "Negotiation",
+      "parentSkillId": null
+    },
+    {
+      "id": "QUALITY_INSPECTION",
+      "name": "Quality Inspection",
+      "parentSkillId": "INSPECTION"
+    },
+    {
+      "id": "QUOTE_EVALUATION",
+      "name": "Quote Evaluation",
+      "parentSkillId": null
+    },
+    {
+      "id": "REQUIREMENT_ANALYSIS",
+      "name": "Requirement Analysis",
+      "parentSkillId": null
+    },
+    {
+      "id": "RFQ",
+      "name": "Rfq",
+      "parentSkillId": null
+    },
+    {
+      "id": "SOURCING",
+      "name": "Sourcing",
+      "parentSkillId": null
+    },
+    {
+      "id": "STRATEGIC_NEGOTIATION",
+      "name": "Strategic Negotiation",
+      "parentSkillId": "NEGOTIATION"
+    }
+  ],
+  "persons": [
+    {
+      "id": "P1",
+      "name": "P1",
+      "departmentId": "D001",
+      "active": true,
+      "capacityMinutesPerWeek": 2400
+    },
+    {
+      "id": "P2",
+      "name": "P2",
+      "departmentId": "D001",
+      "active": true,
+      "capacityMinutesPerWeek": 2400
+    },
+    {
+      "id": "P3",
+      "name": "P3",
+      "departmentId": "D001",
+      "active": true,
+      "capacityMinutesPerWeek": 2400
+    },
+    {
+      "id": "REQ",
+      "name": "REQ",
+      "departmentId": "D001",
+      "active": true,
+      "capacityMinutesPerWeek": 2400
+    }
+  ],
+  "personSkills": [
+    {
+      "personId": "P1",
+      "skillId": "RFQ",
+      "level": 4,
+      "validUntilWeek": "2027-W52"
+    },
+    {
+      "personId": "P1",
+      "skillId": "SOURCING",
+      "level": 4,
+      "validUntilWeek": "2027-W52"
+    },
+    {
+      "personId": "P2",
+      "skillId": "APPROVAL",
+      "level": 4,
+      "validUntilWeek": "2027-W52"
+    },
+    {
+      "personId": "P2",
+      "skillId": "RFQ",
+      "level": 4,
+      "validUntilWeek": "2027-W52"
+    },
+    {
+      "personId": "P2",
+      "skillId": "SOURCING",
+      "level": 4,
+      "validUntilWeek": "2027-W52"
+    },
+    {
+      "personId": "P3",
+      "skillId": "INSPECTION",
+      "level": 4,
+      "validUntilWeek": "2027-W52"
+    }
+  ],
+  "personRoles": [
+    {
+      "personId": "P1",
+      "roleId": "BUYER"
+    },
+    {
+      "personId": "P2",
+      "roleId": "APPROVER"
+    },
+    {
+      "personId": "P2",
+      "roleId": "BUYER"
+    },
+    {
+      "personId": "P3",
+      "roleId": "INSPECTOR"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "S001",
+      "name": "Supplier-01",
+      "riskLevel": "LOW"
+    }
+  ],
+  "cases": [
+    {
+      "id": "C1",
+      "category": "IT",
+      "amountJPY": 1000000,
+      "supplierId": "S001",
+      "status": "IN_PROGRESS",
+      "requesterId": "REQ"
+    },
+    {
+      "id": "C2",
+      "category": "IT",
+      "amountJPY": 1000000,
+      "supplierId": "S001",
+      "status": "IN_PROGRESS",
+      "requesterId": "REQ"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T1",
+      "caseId": "C1",
+      "stage": "RFQ",
+      "status": "OPEN",
+      "week": "2027-W01",
+      "workloadMinutes": 480,
+      "requiredRole": "BUYER",
+      "priority": 3
+    },
+    {
+      "id": "T2",
+      "caseId": "C1",
+      "stage": "APPROVAL",
+      "status": "OPEN",
+      "week": "2027-W01",
+      "workloadMinutes": 480,
+      "requiredRole": "APPROVER",
+      "priority": 3
+    },
+    {
+      "id": "T3",
+      "caseId": "C2",
+      "stage": "RFQ",
+      "status": "OPEN",
+      "week": "2027-W01",
+      "workloadMinutes": 480,
+      "requiredRole": "BUYER",
+      "priority": 3
+    },
+    {
+      "id": "T4",
+      "caseId": "C2",
+      "stage": "INSPECTION",
+      "status": "OPEN",
+      "week": "2027-W01",
+      "workloadMinutes": 480,
+      "requiredRole": "INSPECTOR",
+      "priority": 3
+    }
+  ],
+  "requirements": [
+    {
+      "taskId": "T1",
+      "skillId": "RFQ",
+      "minLevel": 3
+    },
+    {
+      "taskId": "T1",
+      "skillId": "SOURCING",
+      "minLevel": 3
+    },
+    {
+      "taskId": "T2",
+      "skillId": "APPROVAL",
+      "minLevel": 3
+    },
+    {
+      "taskId": "T3",
+      "skillId": "RFQ",
+      "minLevel": 3
+    },
+    {
+      "taskId": "T3",
+      "skillId": "SOURCING",
+      "minLevel": 3
+    },
+    {
+      "taskId": "T4",
+      "skillId": "INSPECTION",
+      "minLevel": 3
+    }
+  ],
+  "dependencies": [
+    {
+      "taskId": "T2",
+      "predecessorId": "T1"
+    },
+    {
+      "taskId": "T4",
+      "predecessorId": "T3"
+    }
+  ],
+  "conflicts": [],
+  "actors": [
+    {
+      "id": "A001",
+      "personId": null,
+      "roleIds": [
+        "MANAGER"
+      ]
+    },
+    {
+      "id": "A002",
+      "personId": null,
+      "roleIds": [
+        "MANAGER"
+      ]
+    }
+  ],
+  "assignments": []
+}

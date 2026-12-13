@@ -1,0 +1,98 @@
+[
+  {
+    "id": "C001",
+    "category": "FACILITY",
+    "amountJPY": 3000000,
+    "supplierId": "S001",
+    "status": "IN_PROGRESS",
+    "requesterId": "P030"
+  },
+  {
+    "id": "C002",
+    "category": "IT",
+    "amountJPY": 43600000,
+    "supplierId": "S002",
+    "status": "IN_PROGRESS",
+    "requesterId": "P019"
+  },
+  {
+    "id": "C003",
+    "category": "FACILITY",
+    "amountJPY": 3600000,
+    "supplierId": "S003",
+    "status": "IN_PROGRESS",
+    "requesterId": "P030"
+  },
+  {
+    "id": "C004",
+    "category": "IT",
+    "amountJPY": 34600000,
+    "supplierId": "S004",
+    "status": "IN_PROGRESS",
+    "requesterId": "P028"
+  },
+  {
+    "id": "C005",
+    "category": "MATERIAL",
+    "amountJPY": 6200000,
+    "supplierId": "S005",
+    "status": "IN_PROGRESS",
+    "requesterId": "P030"
+  },
+  {
+    "id": "C006",
+    "category": "FACILITY",
+    "amountJPY": 29700000,
+    "supplierId": "S006",
+    "status": "IN_PROGRESS",
+    "requesterId": "P030"
+  },
+  {
+    "id": "C007",
+    "category": "IT",
+    "amountJPY": 31800000,
+    "supplierId": "S007",
+    "status": "IN_PROGRESS",
+    "requesterId": "P028"
+  },
+  {
+    "id": "C008",
+    "category": "MATERIAL",
+    "amountJPY": 33700000,
+    "supplierId": "S008",
+    "status": "IN_PROGRESS",
+    "requesterId": "P030"
+  },
+  {
+    "id": "C009",
+    "category": "LOGISTICS",
+    "amountJPY": 47900000,
+    "supplierId": "S009",
+    "status": "IN_PROGRESS",
+    "requesterId": "P029"
+  },
+  {
+    "id": "C010",
+    "category": "FACILITY",
+    "amountJPY": 34300000,
+    "supplierId": "S010",
+    "status": "IN_PROGRESS",
+    "requesterId": "P030"
+  },
+  {
+    "id": "C011",
+    "category": "LOGISTICS",
+    "amountJPY": 12300000,
+    "supplierId": "S011",
+    "status": "IN_PROGRESS",
+    "requesterId": "P029"
+  },
+  {
+    "id": "C012",
+    "category": "MATERIAL",
+    "amountJPY": 6800000,
+    "supplierId": "S012",
+    "status": "IN_PROGRESS",
+    "requesterId": "P030"
+  }
+]

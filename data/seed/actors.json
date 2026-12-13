@@ -1,0 +1,30 @@
+[
+  {
+    "id": "A001",
+    "personId": "P026",
+    "roleIds": [
+      "MANAGER"
+    ]
+  },
+  {
+    "id": "A002",
+    "personId": "P027",
+    "roleIds": [
+      "MANAGER"
+    ]
+  },
+  {
+    "id": "A003",
+    "personId": "P005",
+    "roleIds": [
+      "APPROVER"
+    ]
+  },
+  {
+    "id": "A004",
+    "personId": "P001",
+    "roleIds": [
+      "BUYER"
+    ]
+  }
+]

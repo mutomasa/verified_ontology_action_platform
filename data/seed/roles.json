@@ -1,0 +1,22 @@
+[
+  {
+    "id": "APPROVER",
+    "name": "Approver"
+  },
+  {
+    "id": "BUYER",
+    "name": "Buyer"
+  },
+  {
+    "id": "INSPECTOR",
+    "name": "Inspector"
+  },
+  {
+    "id": "LEGAL",
+    "name": "Legal"
+  },
+  {
+    "id": "MANAGER",
+    "name": "Manager"
+  }
+]

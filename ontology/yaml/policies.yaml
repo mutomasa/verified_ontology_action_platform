@@ -1,0 +1,23 @@
+# 業務ポリシーの原本。
+schemaVersion: "1.0"
+policies:
+  # 下位スキル: 直接の上位スキル。下位スキルの保有者は上位スキルの要件も同じレベルで満たす。
+  skillHierarchy:
+    GLOBAL_SOURCING: SOURCING
+    E_RFQ: RFQ
+    COST_ANALYSIS: QUOTE_EVALUATION
+    STRATEGIC_NEGOTIATION: NEGOTIATION
+    LEGAL_COMPLIANCE: CONTRACT_REVIEW
+    LOGISTICS: DELIVERY_MANAGEMENT
+    QUALITY_INSPECTION: INSPECTION
+  capacity:
+    # 完了しても同じ週の実績負荷は残る。取消だけが予約を解除する。
+    countedStatuses: [PROPOSED, CONFIRMED, COMPLETED]
+  segregationOfDuties:
+    # 同一案件で同じ人が兼ねられないロールの組
+    conflictingRoles:
+      - [BUYER, APPROVER]
+      - [BUYER, INSPECTOR]
+    countedStatuses: [PROPOSED, CONFIRMED, COMPLETED]
+    # 購買依頼者が自分の案件で担当できないロール
+    requesterConflictingRoles: [APPROVER]

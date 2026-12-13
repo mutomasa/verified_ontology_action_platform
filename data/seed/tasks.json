@@ -1,0 +1,962 @@
+[
+  {
+    "id": "T001",
+    "caseId": "C001",
+    "stage": "RFQ",
+    "status": "OPEN",
+    "week": "2027-W01",
+    "workloadMinutes": 480,
+    "requiredRole": "BUYER",
+    "priority": 3
+  },
+  {
+    "id": "T002",
+    "caseId": "C001",
+    "stage": "REQUIREMENTS",
+    "status": "DONE",
+    "week": "2026-W53",
+    "workloadMinutes": 360,
+    "requiredRole": "BUYER",
+    "priority": 3
+  },
+  {
+    "id": "T003",
+    "caseId": "C001",
+    "stage": "EVALUATION",
+    "status": "OPEN",
+    "week": "2027-W02",
+    "workloadMinutes": 240,
+    "requiredRole": "BUYER",
+    "priority": 5
+  },
+  {
+    "id": "T004",
+    "caseId": "C001",
+    "stage": "NEGOTIATION",
+    "status": "OPEN",
+    "week": "2027-W03",
+    "workloadMinutes": 360,
+    "requiredRole": "BUYER",
+    "priority": 5
+  },
+  {
+    "id": "T005",
+    "caseId": "C001",
+    "stage": "CONTRACT_REVIEW",
+    "status": "OPEN",
+    "week": "2027-W04",
+    "workloadMinutes": 360,
+    "requiredRole": "LEGAL",
+    "priority": 2
+  },
+  {
+    "id": "T006",
+    "caseId": "C001",
+    "stage": "APPROVAL",
+    "status": "OPEN",
+    "week": "2027-W05",
+    "workloadMinutes": 600,
+    "requiredRole": "APPROVER",
+    "priority": 4
+  },
+  {
+    "id": "T007",
+    "caseId": "C001",
+    "stage": "DELIVERY",
+    "status": "OPEN",
+    "week": "2027-W06",
+    "workloadMinutes": 480,
+    "requiredRole": "BUYER",
+    "priority": 5
+  },
+  {
+    "id": "T008",
+    "caseId": "C001",
+    "stage": "INSPECTION",
+    "status": "OPEN",
+    "week": "2027-W07",
+    "workloadMinutes": 360,
+    "requiredRole": "INSPECTOR",
+    "priority": 3
+  },
+  {
+    "id": "T009",
+    "caseId": "C002",
+    "stage": "REQUIREMENTS",
+    "status": "OPEN",
+    "week": "2027-W01",
+    "workloadMinutes": 900,
+    "requiredRole": "BUYER",
+    "priority": 2
+  },
+  {
+    "id": "T010",
+    "caseId": "C002",
+    "stage": "RFQ",
+    "status": "OPEN",
+    "week": "2027-W02",
+    "workloadMinutes": 240,
+    "requiredRole": "BUYER",
+    "priority": 3
+  },
+  {
+    "id": "T011",
+    "caseId": "C002",
+    "stage": "EVALUATION",
+    "status": "OPEN",
+    "week": "2027-W03",
+    "workloadMinutes": 600,
+    "requiredRole": "BUYER",
+    "priority": 3
+  },
+  {
+    "id": "T012",
+    "caseId": "C002",
+    "stage": "NEGOTIATION",
+    "status": "OPEN",
+    "week": "2027-W04",
+    "workloadMinutes": 240,
+    "requiredRole": "BUYER",
+    "priority": 2
+  },
+  {
+    "id": "T013",
+    "caseId": "C002",
+    "stage": "CONTRACT_REVIEW",
+    "status": "OPEN",
+    "week": "2027-W05",
+    "workloadMinutes": 480,
+    "requiredRole": "LEGAL",
+    "priority": 2
+  },
+  {
+    "id": "T014",
+    "caseId": "C002",
+    "stage": "APPROVAL",
+    "status": "OPEN",
+    "week": "2027-W06",
+    "workloadMinutes": 600,
+    "requiredRole": "APPROVER",
+    "priority": 4
+  },
+  {
+    "id": "T015",
+    "caseId": "C002",
+    "stage": "DELIVERY",
+    "status": "OPEN",
+    "week": "2027-W07",
+    "workloadMinutes": 600,
+    "requiredRole": "BUYER",
+    "priority": 2
+  },
+  {
+    "id": "T016",
+    "caseId": "C002",
+    "stage": "INSPECTION",
+    "status": "OPEN",
+    "week": "2027-W08",
+    "workloadMinutes": 480,
+    "requiredRole": "INSPECTOR",
+    "priority": 2
+  },
+  {
+    "id": "T017",
+    "caseId": "C003",
+    "stage": "REQUIREMENTS",
+    "status": "OPEN",
+    "week": "2027-W01",
+    "workloadMinutes": 900,
+    "requiredRole": "BUYER",
+    "priority": 5
+  },
+  {
+    "id": "T018",
+    "caseId": "C003",
+    "stage": "RFQ",
+    "status": "OPEN",
+    "week": "2027-W02",
+    "workloadMinutes": 480,
+    "requiredRole": "BUYER",
+    "priority": 5
+  },
+  {
+    "id": "T019",
+    "caseId": "C003",
+    "stage": "EVALUATION",
+    "status": "OPEN",
+    "week": "2027-W03",
+    "workloadMinutes": 600,
+    "requiredRole": "BUYER",
+    "priority": 5
+  },
+  {
+    "id": "T020",
+    "caseId": "C003",
+    "stage": "NEGOTIATION",
+    "status": "OPEN",
+    "week": "2027-W04",
+    "workloadMinutes": 600,
+    "requiredRole": "BUYER",
+    "priority": 3
+  },
+  {
+    "id": "T021",
+    "caseId": "C003",
+    "stage": "CONTRACT_REVIEW",
+    "status": "OPEN",
+    "week": "2027-W05",
+    "workloadMinutes": 360,
+    "requiredRole": "LEGAL",
+    "priority": 2
+  },
+  {
+    "id": "T022",
+    "caseId": "C003",
+    "stage": "APPROVAL",
+    "status": "OPEN",
+    "week": "2027-W06",
+    "workloadMinutes": 600,
+    "requiredRole": "APPROVER",
+    "priority": 1
+  },
+  {
+    "id": "T023",
+    "caseId": "C003",
+    "stage": "DELIVERY",
+    "status": "OPEN",
+    "week": "2027-W07",
+    "workloadMinutes": 240,
+    "requiredRole": "BUYER",
+    "priority": 1
+  },
+  {
+    "id": "T024",
+    "caseId": "C003",
+    "stage": "INSPECTION",
+    "status": "OPEN",
+    "week": "2027-W08",
+    "workloadMinutes": 360,
+    "requiredRole": "INSPECTOR",
+    "priority": 2
+  },
+  {
+    "id": "T025",
+    "caseId": "C004",
+    "stage": "REQUIREMENTS",
+    "status": "OPEN",
+    "week": "2027-W01",
+    "workloadMinutes": 1110,
+    "requiredRole": "BUYER",
+    "priority": 5
+  },
+  {
+    "id": "T026",
+    "caseId": "C004",
+    "stage": "RFQ",
+    "status": "OPEN",
+    "week": "2027-W02",
+    "workloadMinutes": 240,
+    "requiredRole": "BUYER",
+    "priority": 4
+  },
+  {
+    "id": "T027",
+    "caseId": "C004",
+    "stage": "EVALUATION",
+    "status": "OPEN",
+    "week": "2027-W03",
+    "workloadMinutes": 600,
+    "requiredRole": "BUYER",
+    "priority": 5
+  },
+  {
+    "id": "T028",
+    "caseId": "C004",
+    "stage": "NEGOTIATION",
+    "status": "OPEN",
+    "week": "2027-W04",
+    "workloadMinutes": 600,
+    "requiredRole": "BUYER",
+    "priority": 5
+  },
+  {
+    "id": "T029",
+    "caseId": "C004",
+    "stage": "CONTRACT_REVIEW",
+    "status": "OPEN",
+    "week": "2027-W05",
+    "workloadMinutes": 480,
+    "requiredRole": "LEGAL",
+    "priority": 5
+  },
+  {
+    "id": "T030",
+    "caseId": "C004",
+    "stage": "APPROVAL",
+    "status": "OPEN",
+    "week": "2027-W06",
+    "workloadMinutes": 240,
+    "requiredRole": "APPROVER",
+    "priority": 1
+  },
+  {
+    "id": "T031",
+    "caseId": "C004",
+    "stage": "DELIVERY",
+    "status": "OPEN",
+    "week": "2027-W07",
+    "workloadMinutes": 480,
+    "requiredRole": "BUYER",
+    "priority": 3
+  },
+  {
+    "id": "T032",
+    "caseId": "C004",
+    "stage": "INSPECTION",
+    "status": "OPEN",
+    "week": "2027-W08",
+    "workloadMinutes": 240,
+    "requiredRole": "INSPECTOR",
+    "priority": 3
+  },
+  {
+    "id": "T033",
+    "caseId": "C005",
+    "stage": "REQUIREMENTS",
+    "status": "OPEN",
+    "week": "2027-W01",
+    "workloadMinutes": 1110,
+    "requiredRole": "BUYER",
+    "priority": 2
+  },
+  {
+    "id": "T034",
+    "caseId": "C005",
+    "stage": "RFQ",
+    "status": "OPEN",
+    "week": "2027-W02",
+    "workloadMinutes": 600,
+    "requiredRole": "BUYER",
+    "priority": 1
+  },
+  {
+    "id": "T035",
+    "caseId": "C005",
+    "stage": "EVALUATION",
+    "status": "OPEN",
+    "week": "2027-W03",
+    "workloadMinutes": 480,
+    "requiredRole": "BUYER",
+    "priority": 5
+  },
+  {
+    "id": "T036",
+    "caseId": "C005",
+    "stage": "NEGOTIATION",
+    "status": "OPEN",
+    "week": "2027-W04",
+    "workloadMinutes": 360,
+    "requiredRole": "BUYER",
+    "priority": 5
+  },
+  {
+    "id": "T037",
+    "caseId": "C005",
+    "stage": "CONTRACT_REVIEW",
+    "status": "OPEN",
+    "week": "2027-W05",
+    "workloadMinutes": 240,
+    "requiredRole": "LEGAL",
+    "priority": 3
+  },
+  {
+    "id": "T038",
+    "caseId": "C005",
+    "stage": "APPROVAL",
+    "status": "OPEN",
+    "week": "2027-W06",
+    "workloadMinutes": 360,
+    "requiredRole": "APPROVER",
+    "priority": 2
+  },
+  {
+    "id": "T039",
+    "caseId": "C005",
+    "stage": "DELIVERY",
+    "status": "OPEN",
+    "week": "2027-W07",
+    "workloadMinutes": 480,
+    "requiredRole": "BUYER",
+    "priority": 2
+  },
+  {
+    "id": "T040",
+    "caseId": "C005",
+    "stage": "INSPECTION",
+    "status": "OPEN",
+    "week": "2027-W08",
+    "workloadMinutes": 240,
+    "requiredRole": "INSPECTOR",
+    "priority": 5
+  },
+  {
+    "id": "T041",
+    "caseId": "C006",
+    "stage": "REQUIREMENTS",
+    "status": "OPEN",
+    "week": "2027-W01",
+    "workloadMinutes": 600,
+    "requiredRole": "BUYER",
+    "priority": 4
+  },
+  {
+    "id": "T042",
+    "caseId": "C006",
+    "stage": "RFQ",
+    "status": "OPEN",
+    "week": "2027-W02",
+    "workloadMinutes": 240,
+    "requiredRole": "BUYER",
+    "priority": 1
+  },
+  {
+    "id": "T043",
+    "caseId": "C006",
+    "stage": "EVALUATION",
+    "status": "OPEN",
+    "week": "2027-W03",
+    "workloadMinutes": 480,
+    "requiredRole": "BUYER",
+    "priority": 3
+  },
+  {
+    "id": "T044",
+    "caseId": "C006",
+    "stage": "NEGOTIATION",
+    "status": "OPEN",
+    "week": "2027-W04",
+    "workloadMinutes": 360,
+    "requiredRole": "BUYER",
+    "priority": 1
+  },
+  {
+    "id": "T045",
+    "caseId": "C006",
+    "stage": "CONTRACT_REVIEW",
+    "status": "OPEN",
+    "week": "2027-W05",
+    "workloadMinutes": 360,
+    "requiredRole": "LEGAL",
+    "priority": 5
+  },
+  {
+    "id": "T046",
+    "caseId": "C006",
+    "stage": "APPROVAL",
+    "status": "OPEN",
+    "week": "2027-W06",
+    "workloadMinutes": 240,
+    "requiredRole": "APPROVER",
+    "priority": 1
+  },
+  {
+    "id": "T047",
+    "caseId": "C006",
+    "stage": "DELIVERY",
+    "status": "OPEN",
+    "week": "2027-W07",
+    "workloadMinutes": 600,
+    "requiredRole": "BUYER",
+    "priority": 1
+  },
+  {
+    "id": "T048",
+    "caseId": "C006",
+    "stage": "INSPECTION",
+    "status": "OPEN",
+    "week": "2027-W08",
+    "workloadMinutes": 360,
+    "requiredRole": "INSPECTOR",
+    "priority": 2
+  },
+  {
+    "id": "T049",
+    "caseId": "C007",
+    "stage": "REQUIREMENTS",
+    "status": "OPEN",
+    "week": "2027-W01",
+    "workloadMinutes": 600,
+    "requiredRole": "BUYER",
+    "priority": 5
+  },
+  {
+    "id": "T050",
+    "caseId": "C007",
+    "stage": "RFQ",
+    "status": "OPEN",
+    "week": "2027-W02",
+    "workloadMinutes": 360,
+    "requiredRole": "BUYER",
+    "priority": 3
+  },
+  {
+    "id": "T051",
+    "caseId": "C007",
+    "stage": "EVALUATION",
+    "status": "OPEN",
+    "week": "2027-W03",
+    "workloadMinutes": 600,
+    "requiredRole": "BUYER",
+    "priority": 2
+  },
+  {
+    "id": "T052",
+    "caseId": "C007",
+    "stage": "NEGOTIATION",
+    "status": "OPEN",
+    "week": "2027-W04",
+    "workloadMinutes": 360,
+    "requiredRole": "BUYER",
+    "priority": 3
+  },
+  {
+    "id": "T053",
+    "caseId": "C007",
+    "stage": "CONTRACT_REVIEW",
+    "status": "OPEN",
+    "week": "2027-W05",
+    "workloadMinutes": 600,
+    "requiredRole": "LEGAL",
+    "priority": 3
+  },
+  {
+    "id": "T054",
+    "caseId": "C007",
+    "stage": "APPROVAL",
+    "status": "OPEN",
+    "week": "2027-W06",
+    "workloadMinutes": 600,
+    "requiredRole": "APPROVER",
+    "priority": 5
+  },
+  {
+    "id": "T055",
+    "caseId": "C007",
+    "stage": "DELIVERY",
+    "status": "OPEN",
+    "week": "2027-W07",
+    "workloadMinutes": 600,
+    "requiredRole": "BUYER",
+    "priority": 1
+  },
+  {
+    "id": "T056",
+    "caseId": "C007",
+    "stage": "INSPECTION",
+    "status": "OPEN",
+    "week": "2027-W08",
+    "workloadMinutes": 360,
+    "requiredRole": "INSPECTOR",
+    "priority": 2
+  },
+  {
+    "id": "T057",
+    "caseId": "C008",
+    "stage": "REQUIREMENTS",
+    "status": "OPEN",
+    "week": "2027-W01",
+    "workloadMinutes": 480,
+    "requiredRole": "BUYER",
+    "priority": 3
+  },
+  {
+    "id": "T058",
+    "caseId": "C008",
+    "stage": "RFQ",
+    "status": "OPEN",
+    "week": "2027-W02",
+    "workloadMinutes": 240,
+    "requiredRole": "BUYER",
+    "priority": 5
+  },
+  {
+    "id": "T059",
+    "caseId": "C008",
+    "stage": "EVALUATION",
+    "status": "OPEN",
+    "week": "2027-W03",
+    "workloadMinutes": 360,
+    "requiredRole": "BUYER",
+    "priority": 5
+  },
+  {
+    "id": "T060",
+    "caseId": "C008",
+    "stage": "NEGOTIATION",
+    "status": "OPEN",
+    "week": "2027-W04",
+    "workloadMinutes": 360,
+    "requiredRole": "BUYER",
+    "priority": 1
+  },
+  {
+    "id": "T061",
+    "caseId": "C008",
+    "stage": "CONTRACT_REVIEW",
+    "status": "OPEN",
+    "week": "2027-W05",
+    "workloadMinutes": 240,
+    "requiredRole": "LEGAL",
+    "priority": 1
+  },
+  {
+    "id": "T062",
+    "caseId": "C008",
+    "stage": "APPROVAL",
+    "status": "OPEN",
+    "week": "2027-W06",
+    "workloadMinutes": 360,
+    "requiredRole": "APPROVER",
+    "priority": 1
+  },
+  {
+    "id": "T063",
+    "caseId": "C008",
+    "stage": "DELIVERY",
+    "status": "OPEN",
+    "week": "2027-W07",
+    "workloadMinutes": 240,
+    "requiredRole": "BUYER",
+    "priority": 3
+  },
+  {
+    "id": "T064",
+    "caseId": "C008",
+    "stage": "INSPECTION",
+    "status": "OPEN",
+    "week": "2027-W08",
+    "workloadMinutes": 240,
+    "requiredRole": "INSPECTOR",
+    "priority": 5
+  },
+  {
+    "id": "T065",
+    "caseId": "C009",
+    "stage": "REQUIREMENTS",
+    "status": "OPEN",
+    "week": "2027-W01",
+    "workloadMinutes": 480,
+    "requiredRole": "BUYER",
+    "priority": 3
+  },
+  {
+    "id": "T066",
+    "caseId": "C009",
+    "stage": "RFQ",
+    "status": "OPEN",
+    "week": "2027-W02",
+    "workloadMinutes": 600,
+    "requiredRole": "BUYER",
+    "priority": 2
+  },
+  {
+    "id": "T067",
+    "caseId": "C009",
+    "stage": "EVALUATION",
+    "status": "OPEN",
+    "week": "2027-W03",
+    "workloadMinutes": 360,
+    "requiredRole": "BUYER",
+    "priority": 5
+  },
+  {
+    "id": "T068",
+    "caseId": "C009",
+    "stage": "NEGOTIATION",
+    "status": "OPEN",
+    "week": "2027-W04",
+    "workloadMinutes": 600,
+    "requiredRole": "BUYER",
+    "priority": 2
+  },
+  {
+    "id": "T069",
+    "caseId": "C009",
+    "stage": "CONTRACT_REVIEW",
+    "status": "OPEN",
+    "week": "2027-W05",
+    "workloadMinutes": 600,
+    "requiredRole": "LEGAL",
+    "priority": 4
+  },
+  {
+    "id": "T070",
+    "caseId": "C009",
+    "stage": "APPROVAL",
+    "status": "OPEN",
+    "week": "2027-W06",
+    "workloadMinutes": 360,
+    "requiredRole": "APPROVER",
+    "priority": 1
+  },
+  {
+    "id": "T071",
+    "caseId": "C009",
+    "stage": "DELIVERY",
+    "status": "OPEN",
+    "week": "2027-W07",
+    "workloadMinutes": 240,
+    "requiredRole": "BUYER",
+    "priority": 4
+  },
+  {
+    "id": "T072",
+    "caseId": "C009",
+    "stage": "INSPECTION",
+    "status": "OPEN",
+    "week": "2027-W08",
+    "workloadMinutes": 480,
+    "requiredRole": "INSPECTOR",
+    "priority": 4
+  },
+  {
+    "id": "T073",
+    "caseId": "C010",
+    "stage": "REQUIREMENTS",
+    "status": "OPEN",
+    "week": "2027-W01",
+    "workloadMinutes": 480,
+    "requiredRole": "BUYER",
+    "priority": 4
+  },
+  {
+    "id": "T074",
+    "caseId": "C010",
+    "stage": "RFQ",
+    "status": "OPEN",
+    "week": "2027-W02",
+    "workloadMinutes": 240,
+    "requiredRole": "BUYER",
+    "priority": 1
+  },
+  {
+    "id": "T075",
+    "caseId": "C010",
+    "stage": "EVALUATION",
+    "status": "OPEN",
+    "week": "2027-W03",
+    "workloadMinutes": 240,
+    "requiredRole": "BUYER",
+    "priority": 4
+  },
+  {
+    "id": "T076",
+    "caseId": "C010",
+    "stage": "NEGOTIATION",
+    "status": "OPEN",
+    "week": "2027-W04",
+    "workloadMinutes": 480,
+    "requiredRole": "BUYER",
+    "priority": 1
+  },
+  {
+    "id": "T077",
+    "caseId": "C010",
+    "stage": "CONTRACT_REVIEW",
+    "status": "OPEN",
+    "week": "2027-W05",
+    "workloadMinutes": 360,
+    "requiredRole": "LEGAL",
+    "priority": 2
+  },
+  {
+    "id": "T078",
+    "caseId": "C010",
+    "stage": "APPROVAL",
+    "status": "OPEN",
+    "week": "2027-W06",
+    "workloadMinutes": 360,
+    "requiredRole": "APPROVER",
+    "priority": 5
+  },
+  {
+    "id": "T079",
+    "caseId": "C010",
+    "stage": "DELIVERY",
+    "status": "OPEN",
+    "week": "2027-W07",
+    "workloadMinutes": 600,
+    "requiredRole": "BUYER",
+    "priority": 2
+  },
+  {
+    "id": "T080",
+    "caseId": "C010",
+    "stage": "INSPECTION",
+    "status": "OPEN",
+    "week": "2027-W08",
+    "workloadMinutes": 600,
+    "requiredRole": "INSPECTOR",
+    "priority": 2
+  },
+  {
+    "id": "T081",
+    "caseId": "C011",
+    "stage": "REQUIREMENTS",
+    "status": "OPEN",
+    "week": "2027-W01",
+    "workloadMinutes": 480,
+    "requiredRole": "BUYER",
+    "priority": 4
+  },
+  {
+    "id": "T082",
+    "caseId": "C011",
+    "stage": "RFQ",
+    "status": "OPEN",
+    "week": "2027-W02",
+    "workloadMinutes": 360,
+    "requiredRole": "BUYER",
+    "priority": 1
+  },
+  {
+    "id": "T083",
+    "caseId": "C011",
+    "stage": "EVALUATION",
+    "status": "OPEN",
+    "week": "2027-W03",
+    "workloadMinutes": 600,
+    "requiredRole": "BUYER",
+    "priority": 5
+  },
+  {
+    "id": "T084",
+    "caseId": "C011",
+    "stage": "NEGOTIATION",
+    "status": "OPEN",
+    "week": "2027-W04",
+    "workloadMinutes": 240,
+    "requiredRole": "BUYER",
+    "priority": 1
+  },
+  {
+    "id": "T085",
+    "caseId": "C011",
+    "stage": "CONTRACT_REVIEW",
+    "status": "OPEN",
+    "week": "2027-W05",
+    "workloadMinutes": 240,
+    "requiredRole": "LEGAL",
+    "priority": 1
+  },
+  {
+    "id": "T086",
+    "caseId": "C011",
+    "stage": "APPROVAL",
+    "status": "OPEN",
+    "week": "2027-W06",
+    "workloadMinutes": 360,
+    "requiredRole": "APPROVER",
+    "priority": 2
+  },
+  {
+    "id": "T087",
+    "caseId": "C011",
+    "stage": "DELIVERY",
+    "status": "OPEN",
+    "week": "2027-W07",
+    "workloadMinutes": 600,
+    "requiredRole": "BUYER",
+    "priority": 4
+  },
+  {
+    "id": "T088",
+    "caseId": "C011",
+    "stage": "INSPECTION",
+    "status": "OPEN",
+    "week": "2027-W08",
+    "workloadMinutes": 600,
+    "requiredRole": "INSPECTOR",
+    "priority": 2
+  },
+  {
+    "id": "T089",
+    "caseId": "C012",
+    "stage": "REQUIREMENTS",
+    "status": "OPEN",
+    "week": "2027-W01",
+    "workloadMinutes": 600,
+    "requiredRole": "BUYER",
+    "priority": 1
+  },
+  {
+    "id": "T090",
+    "caseId": "C012",
+    "stage": "RFQ",
+    "status": "OPEN",
+    "week": "2027-W02",
+    "workloadMinutes": 360,
+    "requiredRole": "BUYER",
+    "priority": 4
+  },
+  {
+    "id": "T091",
+    "caseId": "C012",
+    "stage": "EVALUATION",
+    "status": "OPEN",
+    "week": "2027-W03",
+    "workloadMinutes": 240,
+    "requiredRole": "BUYER",
+    "priority": 4
+  },
+  {
+    "id": "T092",
+    "caseId": "C012",
+    "stage": "NEGOTIATION",
+    "status": "OPEN",
+    "week": "2027-W04",
+    "workloadMinutes": 480,
+    "requiredRole": "BUYER",
+    "priority": 4
+  },
+  {
+    "id": "T093",
+    "caseId": "C012",
+    "stage": "CONTRACT_REVIEW",
+    "status": "OPEN",
+    "week": "2027-W05",
+    "workloadMinutes": 480,
+    "requiredRole": "LEGAL",
+    "priority": 4
+  },
+  {
+    "id": "T094",
+    "caseId": "C012",
+    "stage": "APPROVAL",
+    "status": "OPEN",
+    "week": "2027-W06",
+    "workloadMinutes": 600,
+    "requiredRole": "APPROVER",
+    "priority": 2
+  },
+  {
+    "id": "T095",
+    "caseId": "C012",
+    "stage": "DELIVERY",
+    "status": "OPEN",
+    "week": "2027-W07",
+    "workloadMinutes": 360,
+    "requiredRole": "BUYER",
+    "priority": 3
+  },
+  {
+    "id": "T096",
+    "caseId": "C012",
+    "stage": "INSPECTION",
+    "status": "OPEN",
+    "week": "2027-W08",
+    "workloadMinutes": 360,
+    "requiredRole": "INSPECTOR",
+    "priority": 1
+  }
+]

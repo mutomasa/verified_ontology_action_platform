@@ -1,0 +1,31 @@
+# Link Type の原本。方向は from → to。
+schemaVersion: "1.0"
+links:
+  HAS_SKILL:
+    from: Person
+    to: Skill
+    cardinality: many_to_many
+    properties:
+      level: {type: integer, required: true, minimum: 1, maximum: 5}
+      validUntilWeek: {type: isoWeek, required: true}
+  HAS_ROLE: {from: Person, to: Role, cardinality: many_to_many}
+  BELONGS_TO: {from: Person, to: Department, cardinality: many_to_one}
+  SKILL_PARENT: {from: Skill, to: Skill, cardinality: many_to_one}
+  CONSISTS_OF: {from: ProcurementCase, to: Task, cardinality: one_to_many}
+  SUPPLIED_BY: {from: ProcurementCase, to: Supplier, cardinality: many_to_one}
+  REQUESTED_BY: {from: ProcurementCase, to: Person, cardinality: many_to_one}
+  REQUIRES:
+    from: Task
+    to: Skill
+    cardinality: many_to_many
+    properties:
+      minLevel: {type: integer, required: true, minimum: 1, maximum: 5}
+  DEPENDS_ON: {from: Task, to: Task, cardinality: many_to_many}
+  HAS_ASSIGNMENT: {from: Person, to: Assignment, cardinality: one_to_many}
+  FOR_TASK: {from: Assignment, to: Task, cardinality: many_to_one}
+  CONFLICTS_WITH:
+    from: Person
+    to: Supplier
+    cardinality: many_to_many
+    properties:
+      active: {type: boolean, required: true}

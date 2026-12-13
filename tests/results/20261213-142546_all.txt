@@ -1,0 +1,32 @@
+label: all
+started: 2026-12-13T14:25:46+09:00
+command: uv run pytest tests/unit tests/integration
+---
+============================= test session starts ==============================
+platform linux -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/mutomasa/research_engineering/mutomasa/verified_ontology_action_platform
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collected 208 items
+
+tests/unit/test_evaluate_action_assign.py .............................  [ 13%]
+tests/unit/test_guards.py .............................................  [ 35%]
+tests/unit/test_health.py .....                                          [ 37%]
+tests/unit/test_ir_schema.py ................                            [ 45%]
+tests/unit/test_seed_determinism.py ...................                  [ 54%]
+tests/unit/test_snapshot.py ................                             [ 62%]
+tests/unit/test_yaml_loader.py ..........................                [ 75%]
+tests/integration/test_compose_health.py .....                           [ 77%]
+tests/integration/test_pg_assign_person.py ....................          [ 87%]
+tests/integration/test_pg_repository.py ........                         [ 90%]
+tests/integration/test_pg_schema.py ...................                  [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/fastapi/testclient.py:1
+  /home/mutomasa/research_engineering/mutomasa/verified_ontology_action_platform/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 208 passed, 1 warning in 3.39s ========================
+---
+exit_code: 0

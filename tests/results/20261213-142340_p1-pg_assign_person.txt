@@ -1,0 +1,8 @@
+label: p1-pg_assign_person
+started: 2026-12-13T14:23:40+09:00
+command: uv run pytest tests/integration/test_pg_assign_person.py -q --tb=short
+---
+....................                                                     [100%]
+20 passed in 2.07s
+---
+exit_code: 0

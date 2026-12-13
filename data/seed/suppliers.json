@@ -1,0 +1,62 @@
+[
+  {
+    "id": "S001",
+    "name": "Supplier-01",
+    "riskLevel": "HIGH"
+  },
+  {
+    "id": "S002",
+    "name": "Supplier-02",
+    "riskLevel": "HIGH"
+  },
+  {
+    "id": "S003",
+    "name": "Supplier-03",
+    "riskLevel": "HIGH"
+  },
+  {
+    "id": "S004",
+    "name": "Supplier-04",
+    "riskLevel": "LOW"
+  },
+  {
+    "id": "S005",
+    "name": "Supplier-05",
+    "riskLevel": "HIGH"
+  },
+  {
+    "id": "S006",
+    "name": "Supplier-06",
+    "riskLevel": "MEDIUM"
+  },
+  {
+    "id": "S007",
+    "name": "Supplier-07",
+    "riskLevel": "LOW"
+  },
+  {
+    "id": "S008",
+    "name": "Supplier-08",
+    "riskLevel": "LOW"
+  },
+  {
+    "id": "S009",
+    "name": "Supplier-09",
+    "riskLevel": "HIGH"
+  },
+  {
+    "id": "S010",
+    "name": "Supplier-10",
+    "riskLevel": "MEDIUM"
+  },
+  {
+    "id": "S011",
+    "name": "Supplier-11",
+    "riskLevel": "HIGH"
+  },
+  {
+    "id": "S012",
+    "name": "Supplier-12",
+    "riskLevel": "HIGH"
+  }
+]

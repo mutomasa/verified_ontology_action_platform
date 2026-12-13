@@ -1,0 +1,350 @@
+{
+  "$defs": {
+    "ActionParameter": {
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "objectRef",
+          "title": "Type",
+          "type": "string"
+        },
+        "objectType": {
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+          "title": "Objecttype",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "objectType"
+      ],
+      "title": "ActionParameter",
+      "type": "object"
+    },
+    "ActionType": {
+      "additionalProperties": false,
+      "properties": {
+        "target": {
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+          "title": "Target",
+          "type": "string"
+        },
+        "parameters": {
+          "patternProperties": {
+            "^[A-Za-z][A-Za-z0-9_]*$": {
+              "$ref": "#/$defs/ActionParameter"
+            }
+          },
+          "title": "Parameters",
+          "type": "object"
+        },
+        "authorizedRoles": {
+          "items": {
+            "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+            "type": "string"
+          },
+          "title": "Authorizedroles",
+          "type": "array"
+        },
+        "guards": {
+          "items": {
+            "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+            "type": "string"
+          },
+          "title": "Guards",
+          "type": "array"
+        },
+        "effects": {
+          "items": {
+            "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+            "type": "string"
+          },
+          "title": "Effects",
+          "type": "array"
+        }
+      },
+      "required": [
+        "target",
+        "parameters",
+        "authorizedRoles",
+        "guards",
+        "effects"
+      ],
+      "title": "ActionType",
+      "type": "object"
+    },
+    "LinkType": {
+      "additionalProperties": false,
+      "properties": {
+        "from": {
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+          "title": "From",
+          "type": "string"
+        },
+        "to": {
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+          "title": "To",
+          "type": "string"
+        },
+        "cardinality": {
+          "enum": [
+            "one_to_one",
+            "one_to_many",
+            "many_to_one",
+            "many_to_many"
+          ],
+          "title": "Cardinality",
+          "type": "string"
+        },
+        "properties": {
+          "type": "object",
+          "patternProperties": {
+            "^[A-Za-z][A-Za-z0-9_]*$": {
+              "$ref": "#/$defs/PropertyDef"
+            }
+          },
+          "default": {},
+          "title": "Properties"
+        }
+      },
+      "required": [
+        "from",
+        "to",
+        "cardinality"
+      ],
+      "title": "LinkType",
+      "type": "object"
+    },
+    "ObjectType": {
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+          "title": "Key",
+          "type": "string"
+        },
+        "properties": {
+          "type": "object",
+          "patternProperties": {
+            "^[A-Za-z][A-Za-z0-9_]*$": {
+              "$ref": "#/$defs/PropertyDef"
+            }
+          },
+          "title": "Properties"
+        }
+      },
+      "required": [
+        "key",
+        "properties"
+      ],
+      "title": "ObjectType",
+      "type": "object"
+    },
+    "Policies": {
+      "additionalProperties": false,
+      "description": "ガードが参照する業務ポリシー。skill_hierarchy は推移閉包（スキル → 全上位スキル）。",
+      "properties": {
+        "skillHierarchy": {
+          "patternProperties": {
+            "^[A-Za-z][A-Za-z0-9_]*$": {
+              "items": {
+                "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+                "type": "string"
+              },
+              "type": "array"
+            }
+          },
+          "title": "Skillhierarchy",
+          "type": "object"
+        },
+        "capacityCountedStatuses": {
+          "items": {
+            "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+            "type": "string"
+          },
+          "title": "Capacitycountedstatuses",
+          "type": "array"
+        },
+        "sodCountedStatuses": {
+          "items": {
+            "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+            "type": "string"
+          },
+          "title": "Sodcountedstatuses",
+          "type": "array"
+        },
+        "sodConflictingRoles": {
+          "items": {
+            "maxItems": 2,
+            "minItems": 2,
+            "prefixItems": [
+              {
+                "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+                "type": "string"
+              },
+              {
+                "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+                "type": "string"
+              }
+            ],
+            "type": "array"
+          },
+          "title": "Sodconflictingroles",
+          "type": "array"
+        },
+        "requesterConflictingRoles": {
+          "items": {
+            "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+            "type": "string"
+          },
+          "title": "Requesterconflictingroles",
+          "type": "array"
+        }
+      },
+      "required": [
+        "skillHierarchy",
+        "capacityCountedStatuses",
+        "sodCountedStatuses",
+        "sodConflictingRoles",
+        "requesterConflictingRoles"
+      ],
+      "title": "Policies",
+      "type": "object"
+    },
+    "PropertyDef": {
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": [
+            "string",
+            "integer",
+            "boolean",
+            "isoWeek",
+            "enum",
+            "enumList"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "required": {
+          "title": "Required",
+          "type": "boolean"
+        },
+        "values": {
+          "default": [],
+          "items": {
+            "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+            "type": "string"
+          },
+          "title": "Values",
+          "type": "array"
+        },
+        "minimum": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Minimum"
+        },
+        "maximum": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Maximum"
+        }
+      },
+      "required": [
+        "type",
+        "required"
+      ],
+      "title": "PropertyDef",
+      "type": "object"
+    },
+    "SourceRef": {
+      "additionalProperties": false,
+      "description": "原本の出所。比較 hash には含めない。",
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "sha256": {
+          "title": "Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "title": "SourceRef",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "irVersion": {
+      "const": "1.0",
+      "title": "Irversion",
+      "type": "string"
+    },
+    "objects": {
+      "patternProperties": {
+        "^[A-Za-z][A-Za-z0-9_]*$": {
+          "$ref": "#/$defs/ObjectType"
+        }
+      },
+      "title": "Objects",
+      "type": "object"
+    },
+    "links": {
+      "patternProperties": {
+        "^[A-Za-z][A-Za-z0-9_]*$": {
+          "$ref": "#/$defs/LinkType"
+        }
+      },
+      "title": "Links",
+      "type": "object"
+    },
+    "actions": {
+      "patternProperties": {
+        "^[A-Za-z][A-Za-z0-9_]*$": {
+          "$ref": "#/$defs/ActionType"
+        }
+      },
+      "title": "Actions",
+      "type": "object"
+    },
+    "policies": {
+      "$ref": "#/$defs/Policies"
+    },
+    "provenance": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/SourceRef"
+      },
+      "title": "Provenance",
+      "type": "array"
+    }
+  },
+  "required": [
+    "irVersion",
+    "objects",
+    "links",
+    "actions",
+    "policies"
+  ],
+  "title": "OntologyIR",
+  "type": "object"
+}

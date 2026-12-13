@@ -1,0 +1,8 @@
+label: p0-compose-health
+started: 2026-12-13T14:15:02+09:00
+command: uv run pytest tests/integration/test_compose_health.py -q
+---
+.....                                                                    [100%]
+5 passed in 0.44s
+---
+exit_code: 0

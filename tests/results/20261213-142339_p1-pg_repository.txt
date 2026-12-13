@@ -1,0 +1,8 @@
+label: p1-pg_repository
+started: 2026-12-13T14:23:39+09:00
+command: uv run pytest tests/integration/test_pg_repository.py -q --tb=short
+---
+........                                                                 [100%]
+8 passed in 0.42s
+---
+exit_code: 0

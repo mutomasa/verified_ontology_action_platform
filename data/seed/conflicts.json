@@ -1,0 +1,27 @@
+[
+  {
+    "personId": "P004",
+    "supplierId": "S001",
+    "active": true
+  },
+  {
+    "personId": "P012",
+    "supplierId": "S005",
+    "active": true
+  },
+  {
+    "personId": "P013",
+    "supplierId": "S007",
+    "active": true
+  },
+  {
+    "personId": "P017",
+    "supplierId": "S002",
+    "active": true
+  },
+  {
+    "personId": "P020",
+    "supplierId": "S009",
+    "active": false
+  }
+]

@@ -1,0 +1,458 @@
+[
+  {
+    "personId": "P001",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P001",
+    "skillId": "RFQ",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P001",
+    "skillId": "SOURCING",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P002",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P002",
+    "skillId": "RFQ",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P002",
+    "skillId": "SOURCING",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P003",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P003",
+    "skillId": "RFQ",
+    "level": 2,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P003",
+    "skillId": "SOURCING",
+    "level": 2,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P004",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P004",
+    "skillId": "RFQ",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P004",
+    "skillId": "SOURCING",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P005",
+    "skillId": "APPROVAL",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P006",
+    "skillId": "APPROVAL",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P006",
+    "skillId": "RFQ",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P006",
+    "skillId": "SOURCING",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P007",
+    "skillId": "RFQ",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P007",
+    "skillId": "SOURCING",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P008",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P008",
+    "skillId": "NEGOTIATION",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P008",
+    "skillId": "QUOTE_EVALUATION",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P008",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P008",
+    "skillId": "RFQ",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P008",
+    "skillId": "SOURCING",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P009",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P009",
+    "skillId": "NEGOTIATION",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P009",
+    "skillId": "QUOTE_EVALUATION",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P009",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P009",
+    "skillId": "RFQ",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P009",
+    "skillId": "SOURCING",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P010",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P010",
+    "skillId": "NEGOTIATION",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P010",
+    "skillId": "QUOTE_EVALUATION",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P010",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P010",
+    "skillId": "RFQ",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P010",
+    "skillId": "SOURCING",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P011",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P011",
+    "skillId": "GLOBAL_SOURCING",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P011",
+    "skillId": "NEGOTIATION",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P011",
+    "skillId": "QUOTE_EVALUATION",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P011",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P011",
+    "skillId": "RFQ",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P012",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P012",
+    "skillId": "NEGOTIATION",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P012",
+    "skillId": "QUOTE_EVALUATION",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P012",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P012",
+    "skillId": "RFQ",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P012",
+    "skillId": "SOURCING",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P013",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P013",
+    "skillId": "NEGOTIATION",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P013",
+    "skillId": "QUOTE_EVALUATION",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P013",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P013",
+    "skillId": "RFQ",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P013",
+    "skillId": "SOURCING",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P014",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P014",
+    "skillId": "NEGOTIATION",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P014",
+    "skillId": "QUOTE_EVALUATION",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P014",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P014",
+    "skillId": "RFQ",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P014",
+    "skillId": "SOURCING",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P015",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "level": 5,
+    "validUntilWeek": "2026-W53"
+  },
+  {
+    "personId": "P015",
+    "skillId": "NEGOTIATION",
+    "level": 4,
+    "validUntilWeek": "2026-W53"
+  },
+  {
+    "personId": "P015",
+    "skillId": "QUOTE_EVALUATION",
+    "level": 5,
+    "validUntilWeek": "2026-W53"
+  },
+  {
+    "personId": "P015",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "level": 5,
+    "validUntilWeek": "2026-W53"
+  },
+  {
+    "personId": "P015",
+    "skillId": "RFQ",
+    "level": 3,
+    "validUntilWeek": "2026-W53"
+  },
+  {
+    "personId": "P015",
+    "skillId": "SOURCING",
+    "level": 4,
+    "validUntilWeek": "2026-W53"
+  },
+  {
+    "personId": "P016",
+    "skillId": "CONTRACT_REVIEW",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P017",
+    "skillId": "CONTRACT_REVIEW",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P018",
+    "skillId": "CONTRACT_REVIEW",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P019",
+    "skillId": "APPROVAL",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P020",
+    "skillId": "APPROVAL",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P021",
+    "skillId": "APPROVAL",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P022",
+    "skillId": "APPROVAL",
+    "level": 5,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P023",
+    "skillId": "INSPECTION",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P024",
+    "skillId": "INSPECTION",
+    "level": 3,
+    "validUntilWeek": "2027-W52"
+  },
+  {
+    "personId": "P025",
+    "skillId": "INSPECTION",
+    "level": 4,
+    "validUntilWeek": "2027-W52"
+  }
+]

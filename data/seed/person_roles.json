@@ -1,0 +1,114 @@
+[
+  {
+    "personId": "P001",
+    "roleId": "BUYER"
+  },
+  {
+    "personId": "P002",
+    "roleId": "BUYER"
+  },
+  {
+    "personId": "P003",
+    "roleId": "BUYER"
+  },
+  {
+    "personId": "P004",
+    "roleId": "BUYER"
+  },
+  {
+    "personId": "P005",
+    "roleId": "APPROVER"
+  },
+  {
+    "personId": "P006",
+    "roleId": "APPROVER"
+  },
+  {
+    "personId": "P006",
+    "roleId": "BUYER"
+  },
+  {
+    "personId": "P007",
+    "roleId": "BUYER"
+  },
+  {
+    "personId": "P008",
+    "roleId": "BUYER"
+  },
+  {
+    "personId": "P009",
+    "roleId": "BUYER"
+  },
+  {
+    "personId": "P010",
+    "roleId": "BUYER"
+  },
+  {
+    "personId": "P011",
+    "roleId": "BUYER"
+  },
+  {
+    "personId": "P012",
+    "roleId": "BUYER"
+  },
+  {
+    "personId": "P013",
+    "roleId": "BUYER"
+  },
+  {
+    "personId": "P014",
+    "roleId": "BUYER"
+  },
+  {
+    "personId": "P015",
+    "roleId": "BUYER"
+  },
+  {
+    "personId": "P016",
+    "roleId": "LEGAL"
+  },
+  {
+    "personId": "P017",
+    "roleId": "LEGAL"
+  },
+  {
+    "personId": "P018",
+    "roleId": "LEGAL"
+  },
+  {
+    "personId": "P019",
+    "roleId": "APPROVER"
+  },
+  {
+    "personId": "P020",
+    "roleId": "APPROVER"
+  },
+  {
+    "personId": "P021",
+    "roleId": "APPROVER"
+  },
+  {
+    "personId": "P022",
+    "roleId": "APPROVER"
+  },
+  {
+    "personId": "P023",
+    "roleId": "INSPECTOR"
+  },
+  {
+    "personId": "P024",
+    "roleId": "INSPECTOR"
+  },
+  {
+    "personId": "P025",
+    "roleId": "INSPECTOR"
+  },
+  {
+    "personId": "P026",
+    "roleId": "MANAGER"
+  },
+  {
+    "personId": "P027",
+    "roleId": "MANAGER"
+  }
+]

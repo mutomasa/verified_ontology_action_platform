@@ -1,0 +1,542 @@
+[
+  {
+    "taskId": "T001",
+    "skillId": "RFQ",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T001",
+    "skillId": "SOURCING",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T002",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T003",
+    "skillId": "QUOTE_EVALUATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T004",
+    "skillId": "NEGOTIATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T005",
+    "skillId": "CONTRACT_REVIEW",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T006",
+    "skillId": "APPROVAL",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T007",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T008",
+    "skillId": "INSPECTION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T009",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T010",
+    "skillId": "RFQ",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T010",
+    "skillId": "SOURCING",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T011",
+    "skillId": "QUOTE_EVALUATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T012",
+    "skillId": "NEGOTIATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T013",
+    "skillId": "CONTRACT_REVIEW",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T014",
+    "skillId": "APPROVAL",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T015",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T016",
+    "skillId": "INSPECTION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T017",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T018",
+    "skillId": "RFQ",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T018",
+    "skillId": "SOURCING",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T019",
+    "skillId": "QUOTE_EVALUATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T020",
+    "skillId": "NEGOTIATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T021",
+    "skillId": "CONTRACT_REVIEW",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T022",
+    "skillId": "APPROVAL",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T023",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T024",
+    "skillId": "INSPECTION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T025",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T026",
+    "skillId": "RFQ",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T026",
+    "skillId": "SOURCING",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T027",
+    "skillId": "QUOTE_EVALUATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T028",
+    "skillId": "NEGOTIATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T029",
+    "skillId": "CONTRACT_REVIEW",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T030",
+    "skillId": "APPROVAL",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T031",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T032",
+    "skillId": "INSPECTION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T033",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T034",
+    "skillId": "RFQ",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T034",
+    "skillId": "SOURCING",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T035",
+    "skillId": "QUOTE_EVALUATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T036",
+    "skillId": "NEGOTIATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T037",
+    "skillId": "CONTRACT_REVIEW",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T038",
+    "skillId": "APPROVAL",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T039",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T040",
+    "skillId": "INSPECTION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T041",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T042",
+    "skillId": "RFQ",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T042",
+    "skillId": "SOURCING",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T043",
+    "skillId": "QUOTE_EVALUATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T044",
+    "skillId": "NEGOTIATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T045",
+    "skillId": "CONTRACT_REVIEW",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T046",
+    "skillId": "APPROVAL",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T047",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T048",
+    "skillId": "INSPECTION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T049",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T050",
+    "skillId": "RFQ",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T050",
+    "skillId": "SOURCING",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T051",
+    "skillId": "QUOTE_EVALUATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T052",
+    "skillId": "NEGOTIATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T053",
+    "skillId": "CONTRACT_REVIEW",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T054",
+    "skillId": "APPROVAL",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T055",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T056",
+    "skillId": "INSPECTION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T057",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T058",
+    "skillId": "RFQ",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T058",
+    "skillId": "SOURCING",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T059",
+    "skillId": "QUOTE_EVALUATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T060",
+    "skillId": "NEGOTIATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T061",
+    "skillId": "CONTRACT_REVIEW",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T062",
+    "skillId": "APPROVAL",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T063",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T064",
+    "skillId": "INSPECTION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T065",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T066",
+    "skillId": "RFQ",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T066",
+    "skillId": "SOURCING",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T067",
+    "skillId": "QUOTE_EVALUATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T068",
+    "skillId": "NEGOTIATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T069",
+    "skillId": "CONTRACT_REVIEW",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T070",
+    "skillId": "APPROVAL",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T071",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T072",
+    "skillId": "INSPECTION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T073",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T074",
+    "skillId": "RFQ",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T074",
+    "skillId": "SOURCING",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T075",
+    "skillId": "QUOTE_EVALUATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T076",
+    "skillId": "NEGOTIATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T077",
+    "skillId": "CONTRACT_REVIEW",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T078",
+    "skillId": "APPROVAL",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T079",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T080",
+    "skillId": "INSPECTION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T081",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T082",
+    "skillId": "RFQ",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T082",
+    "skillId": "SOURCING",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T083",
+    "skillId": "QUOTE_EVALUATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T084",
+    "skillId": "NEGOTIATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T085",
+    "skillId": "CONTRACT_REVIEW",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T086",
+    "skillId": "APPROVAL",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T087",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T088",
+    "skillId": "INSPECTION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T089",
+    "skillId": "REQUIREMENT_ANALYSIS",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T090",
+    "skillId": "RFQ",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T090",
+    "skillId": "SOURCING",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T091",
+    "skillId": "QUOTE_EVALUATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T092",
+    "skillId": "NEGOTIATION",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T093",
+    "skillId": "CONTRACT_REVIEW",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T094",
+    "skillId": "APPROVAL",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T095",
+    "skillId": "DELIVERY_MANAGEMENT",
+    "minLevel": 3
+  },
+  {
+    "taskId": "T096",
+    "skillId": "INSPECTION",
+    "minLevel": 3
+  }
+]

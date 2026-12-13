@@ -1,0 +1,212 @@
+[
+  {
+    "id": "P001",
+    "name": "Buyer-A",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 2400
+  },
+  {
+    "id": "P002",
+    "name": "Buyer-B",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 2400
+  },
+  {
+    "id": "P003",
+    "name": "Buyer-C",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 2400
+  },
+  {
+    "id": "P004",
+    "name": "Buyer-D",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 2400
+  },
+  {
+    "id": "P005",
+    "name": "Approver-A",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 2400
+  },
+  {
+    "id": "P006",
+    "name": "DualRole-A",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 2400
+  },
+  {
+    "id": "P007",
+    "name": "Inactive-A",
+    "departmentId": "D001",
+    "active": false,
+    "capacityMinutesPerWeek": 2400
+  },
+  {
+    "id": "P008",
+    "name": "Buyer-P008",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 2400
+  },
+  {
+    "id": "P009",
+    "name": "Buyer-P009",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 1800
+  },
+  {
+    "id": "P010",
+    "name": "Buyer-P010",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 2400
+  },
+  {
+    "id": "P011",
+    "name": "Buyer-P011",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 2400
+  },
+  {
+    "id": "P012",
+    "name": "Buyer-P012",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 2400
+  },
+  {
+    "id": "P013",
+    "name": "Buyer-P013",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 1800
+  },
+  {
+    "id": "P014",
+    "name": "Buyer-P014",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 1800
+  },
+  {
+    "id": "P015",
+    "name": "Buyer-P015",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 2100
+  },
+  {
+    "id": "P016",
+    "name": "Legal-P016",
+    "departmentId": "D002",
+    "active": true,
+    "capacityMinutesPerWeek": 1800
+  },
+  {
+    "id": "P017",
+    "name": "Legal-P017",
+    "departmentId": "D002",
+    "active": true,
+    "capacityMinutesPerWeek": 1800
+  },
+  {
+    "id": "P018",
+    "name": "Legal-P018",
+    "departmentId": "D002",
+    "active": true,
+    "capacityMinutesPerWeek": 2100
+  },
+  {
+    "id": "P019",
+    "name": "Approver-P019",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 2400
+  },
+  {
+    "id": "P020",
+    "name": "Approver-P020",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 2400
+  },
+  {
+    "id": "P021",
+    "name": "Approver-P021",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 2400
+  },
+  {
+    "id": "P022",
+    "name": "Approver-P022",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 1800
+  },
+  {
+    "id": "P023",
+    "name": "Inspector-P023",
+    "departmentId": "D003",
+    "active": true,
+    "capacityMinutesPerWeek": 1800
+  },
+  {
+    "id": "P024",
+    "name": "Inspector-P024",
+    "departmentId": "D003",
+    "active": true,
+    "capacityMinutesPerWeek": 1800
+  },
+  {
+    "id": "P025",
+    "name": "Inspector-P025",
+    "departmentId": "D003",
+    "active": true,
+    "capacityMinutesPerWeek": 1800
+  },
+  {
+    "id": "P026",
+    "name": "Manager-P026",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 2100
+  },
+  {
+    "id": "P027",
+    "name": "Manager-P027",
+    "departmentId": "D001",
+    "active": true,
+    "capacityMinutesPerWeek": 2100
+  },
+  {
+    "id": "P028",
+    "name": "Requester-P028",
+    "departmentId": "D004",
+    "active": true,
+    "capacityMinutesPerWeek": 2400
+  },
+  {
+    "id": "P029",
+    "name": "Requester-P029",
+    "departmentId": "D004",
+    "active": true,
+    "capacityMinutesPerWeek": 2100
+  },
+  {
+    "id": "P030",
+    "name": "Requester-P030",
+    "departmentId": "D004",
+    "active": true,
+    "capacityMinutesPerWeek": 1800
+  }
+]

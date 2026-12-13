@@ -1,0 +1,92 @@
+[
+  {
+    "id": "ASG-SEED-001",
+    "taskId": "T002",
+    "personId": "P008",
+    "status": "COMPLETED",
+    "createdBy": "A001",
+    "approvedBy": "A002",
+    "version": 1
+  },
+  {
+    "id": "ASG-SEED-002",
+    "taskId": "T009",
+    "personId": "P001",
+    "status": "CONFIRMED",
+    "createdBy": "A001",
+    "approvedBy": "A002",
+    "version": 1
+  },
+  {
+    "id": "ASG-SEED-003",
+    "taskId": "T017",
+    "personId": "P001",
+    "status": "CONFIRMED",
+    "createdBy": "A001",
+    "approvedBy": "A002",
+    "version": 1
+  },
+  {
+    "id": "ASG-SEED-004",
+    "taskId": "T025",
+    "personId": "P002",
+    "status": "CONFIRMED",
+    "createdBy": "A001",
+    "approvedBy": "A002",
+    "version": 1
+  },
+  {
+    "id": "ASG-SEED-005",
+    "taskId": "T033",
+    "personId": "P002",
+    "status": "CONFIRMED",
+    "createdBy": "A001",
+    "approvedBy": "A002",
+    "version": 1
+  },
+  {
+    "id": "ASG-SEED-006",
+    "taskId": "T041",
+    "personId": "P003",
+    "status": "CONFIRMED",
+    "createdBy": "A001",
+    "approvedBy": "A002",
+    "version": 1
+  },
+  {
+    "id": "ASG-SEED-007",
+    "taskId": "T049",
+    "personId": "P004",
+    "status": "CONFIRMED",
+    "createdBy": "A001",
+    "approvedBy": "A002",
+    "version": 1
+  },
+  {
+    "id": "ASG-SEED-008",
+    "taskId": "T057",
+    "personId": "P009",
+    "status": "CONFIRMED",
+    "createdBy": "A001",
+    "approvedBy": "A002",
+    "version": 1
+  },
+  {
+    "id": "ASG-SEED-009",
+    "taskId": "T065",
+    "personId": "P010",
+    "status": "PROPOSED",
+    "createdBy": "A001",
+    "approvedBy": null,
+    "version": 1
+  },
+  {
+    "id": "ASG-SEED-010",
+    "taskId": "T073",
+    "personId": "P011",
+    "status": "PROPOSED",
+    "createdBy": "A001",
+    "approvedBy": null,
+    "version": 1
+  }
+]

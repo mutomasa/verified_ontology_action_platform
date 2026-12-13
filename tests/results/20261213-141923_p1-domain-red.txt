@@ -1,0 +1,14 @@
+label: p1-domain-red
+started: 2026-12-13T14:19:23+09:00
+command: uv run pytest tests/unit -q
+---
+ImportError while loading conftest '/home/mutomasa/research_engineering/mutomasa/verified_ontology_action_platform/tests/conftest.py'.
+tests/conftest.py:9: in <module>
+    from backend.ontology.yaml_loader import load_yaml_ontology
+backend/ontology/yaml_loader/__init__.py:1: in <module>
+    from backend.ontology.yaml_loader.loader import (
+backend/ontology/yaml_loader/loader.py:5: in <module>
+    from backend.domain.effects import EFFECT_CATALOG
+E   ImportError: cannot import name 'EFFECT_CATALOG' from 'backend.domain.effects' (/home/mutomasa/research_engineering/mutomasa/verified_ontology_action_platform/backend/domain/effects/__init__.py)
+---
+exit_code: 4

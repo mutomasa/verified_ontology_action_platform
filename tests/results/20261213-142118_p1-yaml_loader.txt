@@ -1,0 +1,8 @@
+label: p1-yaml_loader
+started: 2026-12-13T14:21:18+09:00
+command: uv run pytest tests/unit/test_yaml_loader.py -q -W ignore::DeprecationWarning
+---
+..........................                                               [100%]
+26 passed in 0.24s
+---
+exit_code: 0

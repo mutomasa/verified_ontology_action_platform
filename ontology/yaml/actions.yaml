@@ -1,0 +1,22 @@
+# Action Type の原本。guard / effect は登録済み ID だけを参照し、コードは書かない。
+# 残りの第一段階 Action（Approve / Reassign / Cancel）は Phase 2 で追加する。
+schemaVersion: "1.0"
+actions:
+  AssignPerson:
+    target: Task
+    parameters:
+      taskId: {type: objectRef, objectType: Task}
+      personId: {type: objectRef, objectType: Person}
+    authorizedRoles: [MANAGER]
+    guards:
+      - PERSON_ACTIVE
+      - ROLE_MATCH
+      - SKILL_MATCH
+      - CAPACITY_OK
+      - NO_COI
+      - NO_SOD_CONFLICT
+      - TASK_ASSIGNABLE
+      - DEPENDENCIES_DONE
+    effects:
+      - CREATE_PROPOSED_ASSIGNMENT
+      - APPEND_AUDIT

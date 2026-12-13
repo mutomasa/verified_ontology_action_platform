@@ -1,0 +1,72 @@
+# Object Type の原本。型: string / integer / boolean / isoWeek / enum / enumList
+schemaVersion: "1.0"
+objects:
+  Person:
+    key: id
+    properties:
+      id: {type: string, required: true}
+      name: {type: string, required: true}
+      departmentId: {type: string, required: true}
+      active: {type: boolean, required: true}
+      capacityMinutesPerWeek: {type: integer, required: true, minimum: 0}
+  Skill:
+    key: id
+    properties:
+      id: {type: string, required: true}
+      name: {type: string, required: true}
+      parentSkillId: {type: string, required: false}
+  Role:
+    key: id
+    properties:
+      id: {type: enum, required: true, values: [BUYER, LEGAL, APPROVER, INSPECTOR, MANAGER]}
+      name: {type: string, required: true}
+  Department:
+    key: id
+    properties:
+      id: {type: string, required: true}
+      name: {type: string, required: true}
+  Supplier:
+    key: id
+    properties:
+      id: {type: string, required: true}
+      name: {type: string, required: true}
+      riskLevel: {type: enum, required: true, values: [LOW, MEDIUM, HIGH]}
+  ProcurementCase:
+    key: id
+    properties:
+      id: {type: string, required: true}
+      category: {type: string, required: true}
+      amountJPY: {type: integer, required: true, minimum: 0}
+      supplierId: {type: string, required: true}
+      status: {type: enum, required: true, values: [IN_PROGRESS, APPROVED, CLOSED]}
+      requesterId: {type: string, required: true}
+  Task:
+    key: id
+    properties:
+      id: {type: string, required: true}
+      caseId: {type: string, required: true}
+      stage:
+        type: enum
+        required: true
+        values: [REQUIREMENTS, RFQ, EVALUATION, NEGOTIATION, CONTRACT_REVIEW, APPROVAL, DELIVERY, INSPECTION]
+      status: {type: enum, required: true, values: [OPEN, IN_PROGRESS, DONE]}
+      week: {type: isoWeek, required: true}
+      workloadMinutes: {type: integer, required: true, minimum: 1}
+      requiredRole: {type: enum, required: true, values: [BUYER, LEGAL, APPROVER, INSPECTOR, MANAGER]}
+      priority: {type: integer, required: true, minimum: 1, maximum: 5}
+  Assignment:
+    key: id
+    properties:
+      id: {type: string, required: true}
+      taskId: {type: string, required: true}
+      personId: {type: string, required: true}
+      status: {type: enum, required: true, values: [PROPOSED, CONFIRMED, COMPLETED, CANCELLED]}
+      createdBy: {type: string, required: true}
+      approvedBy: {type: string, required: false}
+      version: {type: integer, required: true, minimum: 1}
+  Actor:
+    key: id
+    properties:
+      id: {type: string, required: true}
+      personId: {type: string, required: false}
+      roleIds: {type: enumList, required: true, values: [BUYER, LEGAL, APPROVER, INSPECTOR, MANAGER]}

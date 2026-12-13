@@ -1,0 +1,10 @@
+label: p1-postgres-red
+started: 2026-12-13T14:22:23+09:00
+command: uv run pytest tests/integration/test_pg_schema.py tests/integration/test_pg_repository.py tests/integration/test_pg_assign_person.py -q
+---
+ImportError while loading conftest '/home/mutomasa/research_engineering/mutomasa/verified_ontology_action_platform/tests/integration/conftest.py'.
+tests/integration/conftest.py:14: in <module>
+    from backend.repositories.postgres import PostgresRepository, reset_database, seed_database
+E   ImportError: cannot import name 'PostgresRepository' from 'backend.repositories.postgres' (/home/mutomasa/research_engineering/mutomasa/verified_ontology_action_platform/backend/repositories/postgres/__init__.py)
+---
+exit_code: 4

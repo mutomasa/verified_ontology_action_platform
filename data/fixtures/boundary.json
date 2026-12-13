@@ -1,0 +1,557 @@
+{
+  "departments": [
+    {
+      "id": "D001",
+      "name": "調達部"
+    },
+    {
+      "id": "D002",
+      "name": "法務部"
+    },
+    {
+      "id": "D003",
+      "name": "品質保証部"
+    },
+    {
+      "id": "D004",
+      "name": "事業部"
+    }
+  ],
+  "roles": [
+    {
+      "id": "APPROVER",
+      "name": "Approver"
+    },
+    {
+      "id": "BUYER",
+      "name": "Buyer"
+    },
+    {
+      "id": "INSPECTOR",
+      "name": "Inspector"
+    },
+    {
+      "id": "LEGAL",
+      "name": "Legal"
+    },
+    {
+      "id": "MANAGER",
+      "name": "Manager"
+    }
+  ],
+  "skills": [
+    {
+      "id": "APPROVAL",
+      "name": "Approval",
+      "parentSkillId": null
+    },
+    {
+      "id": "CONTRACT_REVIEW",
+      "name": "Contract Review",
+      "parentSkillId": null
+    },
+    {
+      "id": "COST_ANALYSIS",
+      "name": "Cost Analysis",
+      "parentSkillId": "QUOTE_EVALUATION"
+    },
+    {
+      "id": "DELIVERY_MANAGEMENT",
+      "name": "Delivery Management",
+      "parentSkillId": null
+    },
+    {
+      "id": "E_RFQ",
+      "name": "E Rfq",
+      "parentSkillId": "RFQ"
+    },
+    {
+      "id": "GLOBAL_SOURCING",
+      "name": "Global Sourcing",
+      "parentSkillId": "SOURCING"
+    },
+    {
+      "id": "INSPECTION",
+      "name": "Inspection",
+      "parentSkillId": null
+    },
+    {
+      "id": "LEGAL_COMPLIANCE",
+      "name": "Legal Compliance",
+      "parentSkillId": "CONTRACT_REVIEW"
+    },
+    {
+      "id": "LOGISTICS",
+      "name": "Logistics",
+      "parentSkillId": "DELIVERY_MANAGEMENT"
+    },
+    {
+      "id": "NEGOTIATION",
+      "name": "Negotiation",
+      "parentSkillId": null
+    },
+    {
+      "id": "QUALITY_INSPECTION",
+      "name": "Quality Inspection",
+      "parentSkillId": "INSPECTION"
+    },
+    {
+      "id": "QUOTE_EVALUATION",
+      "name": "Quote Evaluation",
+      "parentSkillId": null
+    },
+    {
+      "id": "REQUIREMENT_ANALYSIS",
+      "name": "Requirement Analysis",
+      "parentSkillId": null
+    },
+    {
+      "id": "RFQ",
+      "name": "Rfq",
+      "parentSkillId": null
+    },
+    {
+      "id": "SOURCING",
+      "name": "Sourcing",
+      "parentSkillId": null
+    },
+    {
+      "id": "STRATEGIC_NEGOTIATION",
+      "name": "Strategic Negotiation",
+      "parentSkillId": "NEGOTIATION"
+    }
+  ],
+  "persons": [
+    {
+      "id": "P006",
+      "name": "P006",
+      "departmentId": "D001",
+      "active": true,
+      "capacityMinutesPerWeek": 2400
+    },
+    {
+      "id": "REQ",
+      "name": "REQ",
+      "departmentId": "D001",
+      "active": true,
+      "capacityMinutesPerWeek": 2400
+    },
+    {
+      "id": "X-AT-LIMIT",
+      "name": "X-AT-LIMIT",
+      "departmentId": "D001",
+      "active": true,
+      "capacityMinutesPerWeek": 2400
+    },
+    {
+      "id": "X-BUSY-NEXT-WEEK",
+      "name": "X-BUSY-NEXT-WEEK",
+      "departmentId": "D001",
+      "active": true,
+      "capacityMinutesPerWeek": 2400
+    },
+    {
+      "id": "X-EXPIRED",
+      "name": "X-EXPIRED",
+      "departmentId": "D001",
+      "active": true,
+      "capacityMinutesPerWeek": 2400
+    },
+    {
+      "id": "X-LAST-VALID-WEEK",
+      "name": "X-LAST-VALID-WEEK",
+      "departmentId": "D001",
+      "active": true,
+      "capacityMinutesPerWeek": 2400
+    },
+    {
+      "id": "X-OVER-LIMIT",
+      "name": "X-OVER-LIMIT",
+      "departmentId": "D001",
+      "active": true,
+      "capacityMinutesPerWeek": 2400
+    }
+  ],
+  "personSkills": [
+    {
+      "personId": "P006",
+      "skillId": "APPROVAL",
+      "level": 4,
+      "validUntilWeek": "2027-W52"
+    },
+    {
+      "personId": "P006",
+      "skillId": "RFQ",
+      "level": 4,
+      "validUntilWeek": "2027-W52"
+    },
+    {
+      "personId": "P006",
+      "skillId": "SOURCING",
+      "level": 4,
+      "validUntilWeek": "2027-W52"
+    },
+    {
+      "personId": "X-AT-LIMIT",
+      "skillId": "RFQ",
+      "level": 4,
+      "validUntilWeek": "2027-W52"
+    },
+    {
+      "personId": "X-AT-LIMIT",
+      "skillId": "SOURCING",
+      "level": 4,
+      "validUntilWeek": "2027-W52"
+    },
+    {
+      "personId": "X-BUSY-NEXT-WEEK",
+      "skillId": "RFQ",
+      "level": 4,
+      "validUntilWeek": "2027-W52"
+    },
+    {
+      "personId": "X-BUSY-NEXT-WEEK",
+      "skillId": "SOURCING",
+      "level": 4,
+      "validUntilWeek": "2027-W52"
+    },
+    {
+      "personId": "X-EXPIRED",
+      "skillId": "RFQ",
+      "level": 4,
+      "validUntilWeek": "2026-W53"
+    },
+    {
+      "personId": "X-EXPIRED",
+      "skillId": "SOURCING",
+      "level": 4,
+      "validUntilWeek": "2026-W53"
+    },
+    {
+      "personId": "X-LAST-VALID-WEEK",
+      "skillId": "RFQ",
+      "level": 4,
+      "validUntilWeek": "2027-W01"
+    },
+    {
+      "personId": "X-LAST-VALID-WEEK",
+      "skillId": "SOURCING",
+      "level": 4,
+      "validUntilWeek": "2027-W01"
+    },
+    {
+      "personId": "X-OVER-LIMIT",
+      "skillId": "RFQ",
+      "level": 4,
+      "validUntilWeek": "2027-W52"
+    },
+    {
+      "personId": "X-OVER-LIMIT",
+      "skillId": "SOURCING",
+      "level": 4,
+      "validUntilWeek": "2027-W52"
+    }
+  ],
+  "personRoles": [
+    {
+      "personId": "P006",
+      "roleId": "APPROVER"
+    },
+    {
+      "personId": "P006",
+      "roleId": "BUYER"
+    },
+    {
+      "personId": "X-AT-LIMIT",
+      "roleId": "BUYER"
+    },
+    {
+      "personId": "X-BUSY-NEXT-WEEK",
+      "roleId": "BUYER"
+    },
+    {
+      "personId": "X-EXPIRED",
+      "roleId": "BUYER"
+    },
+    {
+      "personId": "X-LAST-VALID-WEEK",
+      "roleId": "BUYER"
+    },
+    {
+      "personId": "X-OVER-LIMIT",
+      "roleId": "BUYER"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "S001",
+      "name": "Supplier-01",
+      "riskLevel": "LOW"
+    }
+  ],
+  "cases": [
+    {
+      "id": "C-LOAD",
+      "category": "IT",
+      "amountJPY": 1000000,
+      "supplierId": "S001",
+      "status": "IN_PROGRESS",
+      "requesterId": "REQ"
+    },
+    {
+      "id": "C-SOD",
+      "category": "IT",
+      "amountJPY": 1000000,
+      "supplierId": "S001",
+      "status": "IN_PROGRESS",
+      "requesterId": "REQ"
+    },
+    {
+      "id": "C-X",
+      "category": "IT",
+      "amountJPY": 1000000,
+      "supplierId": "S001",
+      "status": "IN_PROGRESS",
+      "requesterId": "REQ"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "LOAD-X-AT-LIMIT",
+      "caseId": "C-LOAD",
+      "stage": "RFQ",
+      "status": "OPEN",
+      "week": "2027-W01",
+      "workloadMinutes": 1920,
+      "requiredRole": "BUYER",
+      "priority": 3
+    },
+    {
+      "id": "LOAD-X-BUSY-NEXT-WEEK",
+      "caseId": "C-LOAD",
+      "stage": "RFQ",
+      "status": "OPEN",
+      "week": "2027-W02",
+      "workloadMinutes": 2400,
+      "requiredRole": "BUYER",
+      "priority": 3
+    },
+    {
+      "id": "LOAD-X-OVER-LIMIT",
+      "caseId": "C-LOAD",
+      "stage": "RFQ",
+      "status": "OPEN",
+      "week": "2027-W01",
+      "workloadMinutes": 1921,
+      "requiredRole": "BUYER",
+      "priority": 3
+    },
+    {
+      "id": "X-APPROVAL",
+      "caseId": "C-SOD",
+      "stage": "APPROVAL",
+      "status": "OPEN",
+      "week": "2027-W01",
+      "workloadMinutes": 480,
+      "requiredRole": "APPROVER",
+      "priority": 3
+    },
+    {
+      "id": "X-BLOCKED",
+      "caseId": "C-X",
+      "stage": "RFQ",
+      "status": "OPEN",
+      "week": "2027-W01",
+      "workloadMinutes": 480,
+      "requiredRole": "BUYER",
+      "priority": 3
+    },
+    {
+      "id": "X-DONE-RFQ",
+      "caseId": "C-SOD",
+      "stage": "RFQ",
+      "status": "DONE",
+      "week": "2027-W01",
+      "workloadMinutes": 480,
+      "requiredRole": "BUYER",
+      "priority": 3
+    },
+    {
+      "id": "X-RFQ",
+      "caseId": "C-X",
+      "stage": "RFQ",
+      "status": "OPEN",
+      "week": "2027-W01",
+      "workloadMinutes": 480,
+      "requiredRole": "BUYER",
+      "priority": 3
+    },
+    {
+      "id": "X-RFQ-NEXT-WEEK",
+      "caseId": "C-X",
+      "stage": "RFQ",
+      "status": "OPEN",
+      "week": "2027-W02",
+      "workloadMinutes": 480,
+      "requiredRole": "BUYER",
+      "priority": 3
+    },
+    {
+      "id": "X-UNFINISHED",
+      "caseId": "C-X",
+      "stage": "REQUIREMENTS",
+      "status": "OPEN",
+      "week": "2027-W01",
+      "workloadMinutes": 480,
+      "requiredRole": "BUYER",
+      "priority": 3
+    }
+  ],
+  "requirements": [
+    {
+      "taskId": "LOAD-X-AT-LIMIT",
+      "skillId": "RFQ",
+      "minLevel": 3
+    },
+    {
+      "taskId": "LOAD-X-AT-LIMIT",
+      "skillId": "SOURCING",
+      "minLevel": 3
+    },
+    {
+      "taskId": "LOAD-X-BUSY-NEXT-WEEK",
+      "skillId": "RFQ",
+      "minLevel": 3
+    },
+    {
+      "taskId": "LOAD-X-BUSY-NEXT-WEEK",
+      "skillId": "SOURCING",
+      "minLevel": 3
+    },
+    {
+      "taskId": "LOAD-X-OVER-LIMIT",
+      "skillId": "RFQ",
+      "minLevel": 3
+    },
+    {
+      "taskId": "LOAD-X-OVER-LIMIT",
+      "skillId": "SOURCING",
+      "minLevel": 3
+    },
+    {
+      "taskId": "X-APPROVAL",
+      "skillId": "APPROVAL",
+      "minLevel": 3
+    },
+    {
+      "taskId": "X-BLOCKED",
+      "skillId": "RFQ",
+      "minLevel": 3
+    },
+    {
+      "taskId": "X-BLOCKED",
+      "skillId": "SOURCING",
+      "minLevel": 3
+    },
+    {
+      "taskId": "X-DONE-RFQ",
+      "skillId": "RFQ",
+      "minLevel": 3
+    },
+    {
+      "taskId": "X-DONE-RFQ",
+      "skillId": "SOURCING",
+      "minLevel": 3
+    },
+    {
+      "taskId": "X-RFQ",
+      "skillId": "RFQ",
+      "minLevel": 3
+    },
+    {
+      "taskId": "X-RFQ",
+      "skillId": "SOURCING",
+      "minLevel": 3
+    },
+    {
+      "taskId": "X-RFQ-NEXT-WEEK",
+      "skillId": "RFQ",
+      "minLevel": 3
+    },
+    {
+      "taskId": "X-RFQ-NEXT-WEEK",
+      "skillId": "SOURCING",
+      "minLevel": 3
+    },
+    {
+      "taskId": "X-UNFINISHED",
+      "skillId": "REQUIREMENT_ANALYSIS",
+      "minLevel": 3
+    }
+  ],
+  "dependencies": [
+    {
+      "taskId": "X-APPROVAL",
+      "predecessorId": "X-DONE-RFQ"
+    },
+    {
+      "taskId": "X-BLOCKED",
+      "predecessorId": "X-UNFINISHED"
+    }
+  ],
+  "conflicts": [],
+  "actors": [
+    {
+      "id": "A001",
+      "personId": null,
+      "roleIds": [
+        "MANAGER"
+      ]
+    },
+    {
+      "id": "A002",
+      "personId": null,
+      "roleIds": [
+        "MANAGER"
+      ]
+    }
+  ],
+  "assignments": [
+    {
+      "id": "ASG-LOAD-X-AT-LIMIT",
+      "taskId": "LOAD-X-AT-LIMIT",
+      "personId": "X-AT-LIMIT",
+      "status": "CONFIRMED",
+      "createdBy": "A001",
+      "approvedBy": "A002",
+      "version": 1
+    },
+    {
+      "id": "ASG-LOAD-X-BUSY-NEXT-WEEK",
+      "taskId": "LOAD-X-BUSY-NEXT-WEEK",
+      "personId": "X-BUSY-NEXT-WEEK",
+      "status": "CONFIRMED",
+      "createdBy": "A001",
+      "approvedBy": "A002",
+      "version": 1
+    },
+    {
+      "id": "ASG-LOAD-X-OVER-LIMIT",
+      "taskId": "LOAD-X-OVER-LIMIT",
+      "personId": "X-OVER-LIMIT",
+      "status": "CONFIRMED",
+      "createdBy": "A001",
+      "approvedBy": "A002",
+      "version": 1
+    },
+    {
+      "id": "ASG-X-DONE-RFQ",
+      "taskId": "X-DONE-RFQ",
+      "personId": "P006",
+      "status": "COMPLETED",
+      "createdBy": "A001",
+      "approvedBy": "A002",
+      "version": 1
+    }
+  ]
+}
